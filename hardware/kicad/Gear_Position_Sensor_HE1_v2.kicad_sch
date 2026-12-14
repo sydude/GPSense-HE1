@@ -2428,7 +2428,7 @@
 		(uuid "11a1a006-3bb2-41a4-8d2d-d3e4b9fbe608")
 	)
 	(junction
-		(at 229.87 30.48)
+		(at 222.25 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2656193a-bd24-4b98-ac1a-be306bdd03a1")
@@ -2440,7 +2440,7 @@
 		(uuid "274a702d-5d65-4089-8e75-fb4847a2a13e")
 	)
 	(junction
-		(at 223.52 40.64)
+		(at 220.98 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29287297-d42e-410c-9e56-e100e8b9d7eb")
@@ -2482,7 +2482,7 @@
 		(uuid "daad9079-2032-4248-b936-be591456ff90")
 	)
 	(junction
-		(at 140.97 55.88)
+		(at 144.78 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df3e357b-c9ad-415f-8902-d5f6ecfb0269")
@@ -2494,7 +2494,7 @@
 		(uuid "feb23fd5-4120-4408-8e2b-aca7b002e248")
 	)
 	(no_connect
-		(at 233.68 35.56)
+		(at 226.06 63.5)
 		(uuid "30602e9d-dda0-4f98-89d8-7cb3b60c5946")
 	)
 	(no_connect
@@ -2527,7 +2527,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 93.98) (xy 246.38 93.98)
+			(xy 194.31 102.87) (xy 187.96 102.87)
 		)
 		(stroke
 			(width 0.1524)
@@ -2597,7 +2597,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 67.31) (xy 140.97 55.88)
+			(xy 144.78 58.42) (xy 144.78 55.88)
 		)
 		(stroke
 			(width 0.1524)
@@ -2607,7 +2607,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 30.48) (xy 273.05 30.48)
+			(xy 261.62 58.42) (xy 265.43 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -2667,7 +2667,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 58.42) (xy 137.16 58.42)
+			(xy 138.43 58.42) (xy 137.16 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -2717,7 +2717,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 35.56) (xy 223.52 40.64)
+			(xy 220.98 63.5) (xy 220.98 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -2727,7 +2727,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 67.31) (xy 140.97 67.31)
+			(xy 152.4 58.42) (xy 144.78 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -2737,7 +2737,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 55.88) (xy 140.97 55.88)
+			(xy 137.16 55.88) (xy 146.05 55.88)
 		)
 		(stroke
 			(width 0.1524)
@@ -2787,7 +2787,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 30.48) (xy 229.87 30.48)
+			(xy 214.63 58.42) (xy 222.25 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -2797,17 +2797,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 55.88) (xy 149.86 55.88)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4fb7371f-ad3d-4508-811d-c988ffafc826")
-	)
-	(wire
-		(pts
-			(xy 233.68 55.88) (xy 229.87 55.88)
+			(xy 226.06 83.82) (xy 222.25 83.82)
 		)
 		(stroke
 			(width 0.1524)
@@ -2817,7 +2807,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 19.05) (xy 229.87 30.48)
+			(xy 222.25 46.99) (xy 222.25 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -2867,7 +2857,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 48.26) (xy 148.59 48.26)
+			(xy 137.16 48.26) (xy 146.05 48.26)
 		)
 		(stroke
 			(width 0.1524)
@@ -2877,7 +2867,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 106.68) (xy 264.16 106.68)
+			(xy 201.93 115.57) (xy 205.74 115.57)
 		)
 		(stroke
 			(width 0.1524)
@@ -2887,7 +2877,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 50.8) (xy 229.87 50.8)
+			(xy 226.06 78.74) (xy 222.25 78.74)
 		)
 		(stroke
 			(width 0.1524)
@@ -2917,7 +2907,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 35.56) (xy 200.66 35.56)
+			(xy 200.66 63.5) (xy 196.85 63.5)
 		)
 		(stroke
 			(width 0.1524)
@@ -2947,7 +2937,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 19.05) (xy 229.87 19.05)
+			(xy 219.71 46.99) (xy 222.25 46.99)
 		)
 		(stroke
 			(width 0.1524)
@@ -2997,7 +2987,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 19.05) (xy 215.9 19.05)
+			(xy 214.63 46.99) (xy 208.28 46.99)
 		)
 		(stroke
 			(width 0.1524)
@@ -3017,7 +3007,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 35.56) (xy 223.52 35.56)
+			(xy 210.82 63.5) (xy 220.98 63.5)
 		)
 		(stroke
 			(width 0.1524)
@@ -3077,7 +3067,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 67.31) (xy 153.67 67.31)
+			(xy 157.48 58.42) (xy 158.75 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -3097,7 +3087,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 55.88) (xy 273.05 55.88)
+			(xy 261.62 83.82) (xy 265.43 83.82)
 		)
 		(stroke
 			(width 0.1524)
@@ -3107,7 +3097,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 106.68) (xy 246.38 106.68)
+			(xy 191.77 115.57) (xy 187.96 115.57)
 		)
 		(stroke
 			(width 0.1524)
@@ -3117,7 +3107,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 40.64) (xy 193.04 40.64)
+			(xy 196.85 68.58) (xy 226.06 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -3137,7 +3127,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 45.72) (xy 229.87 45.72)
+			(xy 226.06 73.66) (xy 222.25 73.66)
 		)
 		(stroke
 			(width 0.1524)
@@ -3197,16 +3187,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 40.64) (xy 223.52 40.64)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "c03b0094-5c80-44f5-9380-40c4ef1bdcfe")
-	)
-	(wire
-		(pts
 			(xy 144.78 106.68) (xy 139.7 106.68)
 		)
 		(stroke
@@ -3217,7 +3197,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 45.72) (xy 149.86 45.72)
+			(xy 137.16 45.72) (xy 146.05 45.72)
 		)
 		(stroke
 			(width 0.1524)
@@ -3237,7 +3217,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 30.48) (xy 233.68 30.48)
+			(xy 222.25 58.42) (xy 226.06 58.42)
 		)
 		(stroke
 			(width 0.1524)
@@ -3267,7 +3247,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 50.8) (xy 147.32 50.8)
+			(xy 137.16 50.8) (xy 146.05 50.8)
 		)
 		(stroke
 			(width 0.1524)
@@ -3297,7 +3277,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 93.98) (xy 264.16 93.98)
+			(xy 199.39 102.87) (xy 205.74 102.87)
 		)
 		(stroke
 			(width 0.1524)
@@ -3347,7 +3327,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 53.34) (xy 166.37 53.34)
+			(xy 137.16 53.34) (xy 146.05 53.34)
 		)
 		(stroke
 			(width 0.1524)
@@ -3387,7 +3367,7 @@
 	)
 	(global_label "LED_GREEN_DRV"
 		(shape bidirectional)
-		(at 147.32 50.8 0)
+		(at 146.05 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3397,7 +3377,7 @@
 		)
 		(uuid "00a34da7-14af-4d47-8cea-2eab4b5c6379")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.8129 50.8 0)
+			(at 159.5429 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3459,7 +3439,7 @@
 	)
 	(global_label "MCU_DAC_OUT"
 		(shape bidirectional)
-		(at 246.38 106.68 180)
+		(at 187.96 115.57 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3469,7 +3449,7 @@
 		)
 		(uuid "2e61ae26-9aa9-4576-9391-b7ad41954c51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.2418 106.68 0)
+			(at 175.8218 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3483,7 +3463,7 @@
 	)
 	(global_label "GEAR_ANALOG_OUT"
 		(shape bidirectional)
-		(at 246.38 93.98 180)
+		(at 187.96 102.87 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3493,7 +3473,7 @@
 		)
 		(uuid "2f06d463-4870-46a1-a805-e8623d252f92")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.2785 93.98 0)
+			(at 172.8585 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3699,7 +3679,7 @@
 	)
 	(global_label "+5V"
 		(shape bidirectional)
-		(at 200.66 35.56 180)
+		(at 196.85 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3709,7 +3689,7 @@
 		)
 		(uuid "5aed3a44-ff85-4ef9-8569-b5d566e0b423")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.0832 35.56 0)
+			(at 191.2732 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,7 +3703,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 273.05 30.48 0)
+		(at 265.43 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3733,7 +3713,7 @@
 		)
 		(uuid "5b418332-1d68-4f68-a430-08e1541d7243")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.6267 30.48 0)
+			(at 271.0067 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3747,7 +3727,7 @@
 	)
 	(global_label "CS"
 		(shape bidirectional)
-		(at 193.04 40.64 180)
+		(at 196.85 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3757,7 +3737,7 @@
 		)
 		(uuid "60d74017-be6d-47a2-9504-b299b7674773")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.4369 40.64 0)
+			(at 192.2469 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3823,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 264.16 93.98 0)
+		(at 205.74 102.87 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3853,7 +3833,7 @@
 		)
 		(uuid "70c9ca4e-e1db-4ed4-a0f5-c899b429d205")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.7367 93.98 0)
+			(at 211.3167 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3867,7 +3847,7 @@
 	)
 	(global_label "+5V"
 		(shape bidirectional)
-		(at 149.86 55.88 0)
+		(at 146.05 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3877,7 +3857,7 @@
 		)
 		(uuid "7319cf5e-f6eb-444a-8e31-f0c8a1a0fd26")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.4368 55.88 0)
+			(at 151.6268 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3891,7 +3871,7 @@
 	)
 	(global_label "CS"
 		(shape bidirectional)
-		(at 166.37 53.34 0)
+		(at 146.05 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3901,7 +3881,7 @@
 		)
 		(uuid "73806b0b-9e30-4c1f-bc05-387f43e1e070")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.9731 53.34 0)
+			(at 150.6531 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3915,7 +3895,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 215.9 19.05 180)
+		(at 208.28 46.99 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3925,7 +3905,7 @@
 		)
 		(uuid "775512dd-bf9e-432f-ace4-812e1a71c915")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.3233 19.05 0)
+			(at 202.7033 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3963,7 +3943,7 @@
 	)
 	(global_label "MCU_DAC_OUT"
 		(shape bidirectional)
-		(at 148.59 48.26 0)
+		(at 146.05 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3973,7 +3953,7 @@
 		)
 		(uuid "7ee47438-2962-44e8-b95a-29c5712b55e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.7282 48.26 0)
+			(at 158.1882 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4155,7 +4135,7 @@
 	)
 	(global_label "GEAR_ANALOG_OUT"
 		(shape bidirectional)
-		(at 264.16 106.68 0)
+		(at 205.74 115.57 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4165,7 +4145,7 @@
 		)
 		(uuid "b1e65385-3849-48e1-a96c-874f13073e95")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 279.2615 106.68 0)
+			(at 220.8415 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4179,7 +4159,7 @@
 	)
 	(global_label "SCK"
 		(shape bidirectional)
-		(at 229.87 55.88 180)
+		(at 222.25 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4189,7 +4169,7 @@
 		)
 		(uuid "b27de155-3525-485e-bd44-57ad1989fdb5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.3779 55.88 0)
+			(at 216.7579 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4251,7 +4231,7 @@
 	)
 	(global_label "MOSI"
 		(shape bidirectional)
-		(at 229.87 45.72 180)
+		(at 222.25 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4261,7 +4241,7 @@
 		)
 		(uuid "b90fd9c8-6c01-49cf-b4b8-53f114a69e10")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.7853 45.72 0)
+			(at 216.1653 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,7 +4279,7 @@
 	)
 	(global_label "+5V"
 		(shape bidirectional)
-		(at 222.25 30.48 180)
+		(at 214.63 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4309,7 +4289,7 @@
 		)
 		(uuid "bad5af26-d992-4d17-b5ac-9f4a3b437417")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.6732 30.48 0)
+			(at 209.0532 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4303,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 273.05 55.88 0)
+		(at 265.43 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4333,7 +4313,7 @@
 		)
 		(uuid "bb7064f8-9a33-45cf-9795-9da012ef3575")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.6267 55.88 0)
+			(at 271.0067 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4347,7 +4327,7 @@
 	)
 	(global_label "SCK"
 		(shape bidirectional)
-		(at 156.21 58.42 0)
+		(at 138.43 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4357,7 +4337,7 @@
 		)
 		(uuid "c0672218-cad8-4919-a089-c24461d6e1ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.7021 58.42 0)
+			(at 143.9221 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4371,7 +4351,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 153.67 67.31 0)
+		(at 158.75 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4381,7 +4361,7 @@
 		)
 		(uuid "cdc68cf9-86e0-4226-812b-7455cf30832c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.2467 67.31 0)
+			(at 164.3267 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +4399,7 @@
 	)
 	(global_label "LED_BLUE_DRV"
 		(shape bidirectional)
-		(at 149.86 45.72 0)
+		(at 146.05 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4429,7 +4409,7 @@
 		)
 		(uuid "d9de6cd3-e989-49dc-b720-c139fe08eec3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.3793 45.72 0)
+			(at 158.5693 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4587,7 +4567,7 @@
 	)
 	(global_label "MISO"
 		(shape bidirectional)
-		(at 229.87 50.8 180)
+		(at 222.25 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4597,7 +4577,7 @@
 		)
 		(uuid "f90cba10-a0df-477f-a35e-a2b6afd8ce3a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.7853 50.8 0)
+			(at 216.1653 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5203,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 255.27 93.98 180)
+		(at 196.85 102.87 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5233,7 +5213,7 @@
 		(dnp no)
 		(uuid "3e8549a4-a06d-454d-8c0c-9df82151a80f")
 		(property "Reference" "C5"
-			(at 255.27 96.52 0)
+			(at 196.85 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5244,7 +5224,7 @@
 			)
 		)
 		(property "Value" "100 nF"
-			(at 255.27 91.44 0)
+			(at 196.85 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5255,7 +5235,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor_HE1_v2-import-fps:CAPC1608X85"
-			(at 255.27 93.98 0)
+			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +5246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 93.98 0)
+			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5277,7 +5257,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 93.98 0)
+			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +5268,7 @@
 			)
 		)
 		(property "CATEGORY" "Capacitor"
-			(at 255.27 110.744 0)
+			(at 196.85 119.634 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,7 +5279,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "0603"
-			(at 255.27 112.268 0)
+			(at 196.85 121.158 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +5290,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 255.27 113.792 0)
+			(at 196.85 122.682 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5321,7 +5301,7 @@
 			)
 		)
 		(property "SUBCATEGORY" "Ceramic Capacitors"
-			(at 255.27 115.316 0)
+			(at 196.85 124.206 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,7 +5312,7 @@
 			)
 		)
 		(property "TYPE" "MLCC"
-			(at 255.27 116.84 0)
+			(at 196.85 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5323,7 @@
 			)
 		)
 		(property "MANUFACTURER" "KYOCERA AVX"
-			(at 255.27 71.12 0)
+			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,7 +5334,7 @@
 			)
 		)
 		(property "MPN" "KAF21BR71H104KM"
-			(at 255.27 116.84 0)
+			(at 196.85 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5365,7 +5345,7 @@
 			)
 		)
 		(property "LCSC" "C20213619"
-			(at 255.27 93.98 0)
+			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6593,7 +6573,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:TMAG5170A2QDGKRDGK0008A-IPC_C")
-		(at 233.68 30.48 0)
+		(at 226.06 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6603,7 +6583,7 @@
 		(dnp no)
 		(uuid "93a8898e-536a-4ae7-aaca-ee90f39bf9c7")
 		(property "Reference" "U1"
-			(at 250.698 23.622 0)
+			(at 243.078 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6614,7 +6594,7 @@
 			)
 		)
 		(property "Value" "TI TMAG5170 Hall Effect Sensor"
-			(at 252.222 62.484 0)
+			(at 244.602 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6625,7 +6605,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor:DGK0008A-IPC_C"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6636,7 +6616,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/tmag5170"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6647,7 +6627,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6658,7 +6638,7 @@
 			)
 		)
 		(property "COPYRIGHT" "Copyright (C) 2026 Ultra Librarian. All rights reserved."
-			(at 233.68 33.0454 0)
+			(at 226.06 60.9854 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6669,7 +6649,7 @@
 			)
 		)
 		(property "MANUFACTURER_NAME" "Texas Instruments"
-			(at 233.68 34.5694 0)
+			(at 226.06 62.5094 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,7 +6660,7 @@
 			)
 		)
 		(property "MANUFACTURER_PART_NUMBER" "TMAG5170A2QDGKR"
-			(at 233.68 36.0934 0)
+			(at 226.06 64.0334 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6691,7 +6671,7 @@
 			)
 		)
 		(property "TYPE" "TYPE"
-			(at 233.68 37.6174 0)
+			(at 226.06 65.5574 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6702,7 +6682,7 @@
 			)
 		)
 		(property "REFDES" "RefDes"
-			(at 233.68 39.1414 0)
+			(at 226.06 67.0814 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +6693,7 @@
 			)
 		)
 		(property "LCSC" "C3716101"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6724,7 +6704,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +6715,7 @@
 			)
 		)
 		(property "MPN" "TMAG5170A2QDGKR"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6746,7 +6726,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "8-pin VSSOP (DGK)"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6757,7 +6737,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 233.68 30.48 0)
+			(at 226.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7297,7 +7277,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 149.86 67.31 180)
+		(at 154.94 58.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7307,7 +7287,7 @@
 		(dnp no)
 		(uuid "b8233ad5-5afe-410f-9eef-6fcd6877cefa")
 		(property "Reference" "C6"
-			(at 149.86 69.85 0)
+			(at 154.94 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7318,7 +7298,7 @@
 			)
 		)
 		(property "Value" ".1 uF"
-			(at 149.86 64.77 0)
+			(at 154.94 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7329,7 +7309,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor_HE1_v2-import-fps:CAPC1608X85"
-			(at 149.86 67.31 0)
+			(at 154.94 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +7320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 67.31 0)
+			(at 154.94 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7351,7 +7331,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 67.31 0)
+			(at 154.94 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7362,7 +7342,7 @@
 			)
 		)
 		(property "CATEGORY" "Capacitor"
-			(at 149.86 84.074 0)
+			(at 154.94 75.184 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7373,7 +7353,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "0603"
-			(at 149.86 85.598 0)
+			(at 154.94 76.708 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,7 +7364,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 149.86 87.122 0)
+			(at 154.94 78.232 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7395,7 +7375,7 @@
 			)
 		)
 		(property "SUBCATEGORY" "Ceramic Capacitors"
-			(at 149.86 88.646 0)
+			(at 154.94 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +7386,7 @@
 			)
 		)
 		(property "TYPE" "MLCC"
-			(at 149.86 90.17 0)
+			(at 154.94 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7417,7 +7397,7 @@
 			)
 		)
 		(property "MANUFACTURER" "KYOCERA AVX"
-			(at 150.495 73.025 0)
+			(at 155.575 64.135 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7428,7 +7408,7 @@
 			)
 		)
 		(property "MPN" "KAF21BR71H104KM"
-			(at 149.86 90.17 0)
+			(at 154.94 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7439,7 +7419,7 @@
 			)
 		)
 		(property "LCSC" "C20213619"
-			(at 149.86 67.31 0)
+			(at 154.94 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7544,7 +7524,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 210.82 35.56 180)
+		(at 205.74 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7554,7 +7534,7 @@
 		(dnp no)
 		(uuid "c60342b9-6f3d-4b63-9e45-40f602e3a72f")
 		(property "Reference" "R6"
-			(at 210.82 38.1 0)
+			(at 205.74 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7565,7 +7545,7 @@
 			)
 		)
 		(property "Value" "10k Ω"
-			(at 210.82 33.02 0)
+			(at 205.74 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7576,7 +7556,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor_HE1_v2-import-fps:RESC1608X60"
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7587,7 +7567,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +7578,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7609,7 +7589,7 @@
 			)
 		)
 		(property "CATEGORY" "Resistors"
-			(at 210.82 49.276 0)
+			(at 205.74 77.216 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7620,7 +7600,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "0603"
-			(at 210.82 50.8 0)
+			(at 205.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,7 +7611,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 210.82 52.324 0)
+			(at 205.74 80.264 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +7622,7 @@
 			)
 		)
 		(property "LCSC" "C98220"
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7653,7 +7633,7 @@
 			)
 		)
 		(property "MANUFACTURER" "YAGEO"
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +7644,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710K"
-			(at 210.82 35.56 0)
+			(at 205.74 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +7763,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:RCHIP-0603(1608-METRIC)_")
-		(at 255.27 106.68 0)
+		(at 196.85 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7793,7 +7773,7 @@
 		(dnp no)
 		(uuid "dad368c2-f0ef-43f9-95a9-3de12284d47b")
 		(property "Reference" "R1"
-			(at 255.27 104.14 0)
+			(at 196.85 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7803,7 +7783,7 @@
 			)
 		)
 		(property "Value" "1k Ohm"
-			(at 255.27 109.22 0)
+			(at 196.85 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7813,7 +7793,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor_HE1_v2-import-fps:RESC1608X60"
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7824,7 +7804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7835,7 +7815,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7846,7 +7826,7 @@
 			)
 		)
 		(property "CATEGORY" "Resistors"
-			(at 255.27 120.396 0)
+			(at 196.85 129.286 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7857,7 +7837,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "0603"
-			(at 255.27 121.92 0)
+			(at 196.85 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +7848,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 255.27 123.444 0)
+			(at 196.85 132.334 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7879,7 +7859,7 @@
 			)
 		)
 		(property "LCSC" "C22548"
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7890,7 +7870,7 @@
 			)
 		)
 		(property "MANUFACTURER" "YAGEO"
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7901,7 +7881,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
-			(at 255.27 106.68 0)
+			(at 196.85 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8097,7 +8077,7 @@
 	)
 	(symbol
 		(lib_id "Gear_Position_Sensor_HE1_v2-eagle-import:CCHIP-0603(1608-METRIC)_")
-		(at 224.79 19.05 0)
+		(at 217.17 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8107,7 +8087,7 @@
 		(dnp no)
 		(uuid "fae1cdce-fe45-41b8-be5f-36392b195313")
 		(property "Reference" "C7"
-			(at 224.79 16.51 0)
+			(at 217.17 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8118,7 +8098,7 @@
 			)
 		)
 		(property "Value" ".1 uF"
-			(at 224.79 21.59 0)
+			(at 217.17 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,7 +8109,7 @@
 			)
 		)
 		(property "Footprint" "Gear_Position_Sensor_HE1_v2-import-fps:CAPC1608X85"
-			(at 224.79 19.05 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8140,7 +8120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 19.05 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8151,7 +8131,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 224.79 19.05 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8162,7 +8142,7 @@
 			)
 		)
 		(property "CATEGORY" "Capacitor"
-			(at 224.79 35.814 0)
+			(at 217.17 63.754 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8173,7 +8153,7 @@
 			)
 		)
 		(property "PACKAGE_SIZE" "0603"
-			(at 224.79 37.338 0)
+			(at 217.17 65.278 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8184,7 +8164,7 @@
 			)
 		)
 		(property "PACKAGE_TYPE" "Surface Mount"
-			(at 224.79 38.862 0)
+			(at 217.17 66.802 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8195,7 +8175,7 @@
 			)
 		)
 		(property "SUBCATEGORY" "Ceramic Capacitors"
-			(at 224.79 40.386 0)
+			(at 217.17 68.326 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8206,7 +8186,7 @@
 			)
 		)
 		(property "TYPE" "MLCC"
-			(at 224.79 41.91 0)
+			(at 217.17 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8217,7 +8197,7 @@
 			)
 		)
 		(property "MANUFACTURER" "KYOCERA AVX"
-			(at 224.79 41.91 0)
+			(at 217.17 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,7 +8208,7 @@
 			)
 		)
 		(property "MPN" "KAF21BR71H104KM"
-			(at 234.95 6.985 0)
+			(at 227.33 34.925 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8219,7 @@
 			)
 		)
 		(property "LCSC" "C20213619"
-			(at 224.79 19.05 0)
+			(at 217.17 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
